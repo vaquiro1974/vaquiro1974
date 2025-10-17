@@ -62,6 +62,15 @@
       </p>
       <p><b>Tags:</b> Docker Compose, Flask, PostgreSQL</p>
     </td>
+    <td align="center" width="33%">
+      <img src="https://github.com/vaquiro1974/portfolio-assets/blob/main/githubAction.PNG" alt="Project Two thumbnail" width="100%" />
+      <h3>CI-CD-pipeline-github-actions-heroku</h3>
+      <p>Complete continuous integration and continuous deployment (CI/CD) pipeline implemented with GitHub Actions, including linting, parallel testing, automated builds, and deployment to Heroku.</p>
+      <p>
+        <a href="https://github.com/vaquiro1974/pokedex-for-ci">Repo</a> • 
+      </p>
+      <p><b>Tags:</b> Node.js/npm, GitHub Actions, Jest/Cypress, Webpack, Heroku</p>
+    </td>
   </tr>
 </table>
 
