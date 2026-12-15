@@ -24,7 +24,7 @@ Ingeniero Cloud con **más de 5 años en redes, telecomunicaciones e infraestruc
 ## Lo que hago en producción
 
 - 💰 **FinOps:** rediseñé los ambientes de desarrollo, QA y UAT de una plataforma en ECS y Aurora con Fargate Spot y horarios automáticos, con un **ahorro estimado del 67 % mensual** y sin cortes no planeados.
-- 🛡️ **Seguridad:** subí el puntaje de **AWS Security Hub de 77–86 % a 87–89 %** en tres cuentas, corrigiendo hallazgos y documentando excepciones.
+- 🛡️ **Seguridad:** subí el puntaje de **AWS Security Hub de 77–86 %** en tres cuentas, corrigiendo hallazgos y documentando excepciones.
 - 📡 **Observabilidad de seguridad:** integré los logs de **AWS WAF y Cloudflare con Wazuh SIEM** para que el SOC reciba todos los eventos.
 - 🏗️ **IaC:** aprovisiono con **Terraform + Atlantis** integrado a Azure DevOps, e incorporo al código recursos creados a mano.
 - 🔐 **Acceso Zero Trust:** administro **NetBird** integrado con las cuentas AWS y gestionado con Terraform.
